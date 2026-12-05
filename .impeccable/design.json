@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "title": "Design System: Laboratorio Casella",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Drafting Paper",
+        "canonical": "oklch(98.7% 0.004 106)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242423",
+          "#40403e",
+          "#5e5e5b",
+          "#7d7d7b",
+          "#9e9e9c",
+          "#c4c4c2",
+          "#eeeeed"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Tracing Grey",
+        "canonical": "oklch(96.2% 0.003 146)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#232423",
+          "#3f403f",
+          "#5c5e5c",
+          "#7c7e7c",
+          "#9d9f9d",
+          "#c3c4c3",
+          "#eeefee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.2% 0.009 240)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222426",
+          "#3d4043",
+          "#5a5e62",
+          "#797e82",
+          "#9b9fa2",
+          "#c1c5c7",
+          "#eceff1"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "oklch(41.1% 0.017 241)",
+        "tonalRamp": [
+          "#090c0e",
+          "#202528",
+          "#3a4146",
+          "#565f65",
+          "#757f86",
+          "#98a0a6",
+          "#bfc5ca",
+          "#ebeff3"
+        ]
+      },
+      "blueprint-blue": {
+        "role": "primary",
+        "displayName": "Blueprint Blue",
+        "canonical": "oklch(46.3% 0.086 246)",
+        "tonalRamp": [
+          "#010c19",
+          "#0d263b",
+          "#21435f",
+          "#366287",
+          "#5382ab",
+          "#7ca3c6",
+          "#a9c8e5",
+          "#dcf2ff"
+        ]
+      },
+      "blueprint-blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Blueprint",
+        "canonical": "oklch(38.5% 0.071 245)",
+        "tonalRamp": [
+          "#020c17",
+          "#122637",
+          "#27435a",
+          "#3e617f",
+          "#5b82a3",
+          "#82a3bf",
+          "#aec8df",
+          "#dff1ff"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(86.1% 0.015 238)",
+        "tonalRamp": [
+          "#090c0d",
+          "#202528",
+          "#3b4145",
+          "#575f64",
+          "#767f85",
+          "#98a0a5",
+          "#bfc5c9",
+          "#ebeff2"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Guide Grey",
+        "canonical": "oklch(74.8% 0.026 239)",
+        "tonalRamp": [
+          "#070c0f",
+          "#1e252a",
+          "#374149",
+          "#526069",
+          "#71808a",
+          "#93a1aa",
+          "#bbc6cd",
+          "#e8f0f5"
+        ]
+      },
+      "blue-wash": {
+        "role": "primary",
+        "displayName": "Blue Wash",
+        "canonical": "rgba(43,93,134,.09)",
+        "tonalRamp": [
+          "#010c19",
+          "#0d263b",
+          "#21435f",
+          "#366287",
+          "#5382ab",
+          "#7ca3c6",
+          "#a9c8e5",
+          "#dcf2ff"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5e5e5e",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "error-red": {
+        "role": "semantic",
+        "displayName": "Error Red",
+        "canonical": "oklch(48.5% 0.150 28)",
+        "tonalRamp": [
+          "#1f0000",
+          "#450c09",
+          "#6f211b",
+          "#9b382f",
+          "#c3574c",
+          "#de8175",
+          "#faaea3",
+          "#ffdfd7"
+        ]
+      },
+      "success-green": {
+        "role": "semantic",
+        "displayName": "Success Green",
+        "canonical": "oklch(46.9% 0.106 153)",
+        "tonalRamp": [
+          "#001003",
+          "#052c15",
+          "#174b2b",
+          "#2b6d43",
+          "#4a8e60",
+          "#76ae86",
+          "#a5d1b0",
+          "#d9f8e0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page H1 only, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s, uppercase."
+      },
+      "spec-figure": {
+        "displayName": "Spec Figure",
+        "purpose": "Values inside title-block cells."
+      },
+      "phone": {
+        "displayName": "Phone",
+        "purpose": "The phone number in the contact block."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3s in steps, platform and level columns."
+      },
+      "part-name": {
+        "displayName": "Part Name",
+        "purpose": "Name column of the parts list."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular figures; 1rem under 640px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The sentence under the H1, in Pencil."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons and the mobile call bar, uppercase."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header links, uppercase, Pencil."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Cell labels, captions, table headers, form labels; uppercase, Pencil."
+      }
+    },
+    "shadows": [
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 3px rgba(43,93,134,.16)",
+        "purpose": "Input and textarea focus, with a Blueprint Blue border. The only box-shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "House ease for button state changes and the exploded-view assembly."
+      },
+      {
+        "name": "button-state",
+        "value": "0.25s",
+        "purpose": "Button background, color and border transitions."
+      },
+      {
+        "name": "hover-state",
+        "value": "0.2s",
+        "purpose": "Nav link, parts-list row, field border transitions."
+      },
+      {
+        "name": "explode",
+        "value": "1.4s",
+        "purpose": "One-time exploded-view settle on load; parts translate from axis offsets to rest. Only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "980px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Blueprint Blue action: Call, form submit.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z\"/></svg>Chiama il laboratorio</a>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1.5px solid var(--ink,#13171a);border-radius:2px;font:700 1.05rem/1 var(--cond,'Barlow Condensed',sans-serif);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease,cubic-bezier(.16,1,.3,1)),color .25s var(--ease,cubic-bezier(.16,1,.3,1)),border-color .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-btn svg{width:18px;height:18px;flex:none}.ds-btn:focus-visible{outline:2px solid var(--blue,#2b5d86);outline-offset:3px}.ds-btn-primary{background:var(--blue);border-color:var(--blue);color:#fff}.ds-btn-primary:hover{background:var(--blue-ink);border-color:var(--blue-ink)}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Ink-outlined secondary action that inverts on hover: WhatsApp, secondary routes.",
+      "html": "<a class=\"ds-btn ds-btn-line\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 18.7Z\"/><path d=\"M9 9.5c.5 2.5 2.5 4.5 5 5\"/></svg>Scrivi su WhatsApp</a>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1.5px solid var(--ink,#13171a);border-radius:2px;font:700 1.05rem/1 var(--cond,'Barlow Condensed',sans-serif);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease,cubic-bezier(.16,1,.3,1)),color .25s var(--ease,cubic-bezier(.16,1,.3,1)),border-color .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-btn svg{width:18px;height:18px;flex:none}.ds-btn:focus-visible{outline:2px solid var(--blue,#2b5d86);outline-offset:3px}.ds-btn-line{background:transparent;color:var(--ink)}.ds-btn-line:hover{background:var(--ink);color:var(--paper)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky header: condensed uppercase links in Pencil, blue underline on hover, Call button right.",
+      "html": "<nav class=\"ds-nav\"><strong class=\"ds-nav-brand\">Laboratorio Casella</strong><ul><li><a href=\"#\">Speedsoft</a></li><li><a href=\"#\">Servizi</a></li><li><a href=\"#\">Contatti</a></li></ul><a class=\"ds-nav-btn\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z\"/></svg>Chiama</a></nav>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px;padding:0 24px;background:rgba(251,251,248,.94);border-bottom:1px solid var(--rule)}.ds-nav-brand{font:700 1.3rem/1 var(--cond);text-transform:uppercase;color:var(--ink)}.ds-nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font:400 1rem/1 var(--cond);letter-spacing:.08em;text-transform:uppercase}.ds-nav ul a{text-decoration:none;color:var(--ink-2);padding:6px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}.ds-nav ul a:hover{color:var(--ink);border-color:var(--blue)}.ds-nav ul a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.ds-nav-btn{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 16px;border:1.5px solid var(--blue);border-radius:2px;background:var(--blue);color:#fff;font:700 .98rem/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background-color .25s var(--ease)}.ds-nav-btn:hover{background:var(--blue-ink);border-color:var(--blue-ink)}"
+    },
+    {
+      "name": "Title Block",
+      "kind": "custom",
+      "refersTo": "title-block-cell",
+      "description": "Spec strip: label, condensed figure and note per cell, hairline dividers, asterisk note row.",
+      "html": "<div class=\"ds-tb\"><div class=\"ds-tb-cell\"><span class=\"ds-lbl\">Risposta al singolo*</span><b>&lt; 30 ms</b><span>su preparazioni speedsoft</span></div><div class=\"ds-tb-cell\"><span class=\"ds-lbl\">Distanza utile*</span><b>64–68 m</b><span>in funzione della configurazione</span></div><div class=\"ds-tb-cell\"><span class=\"ds-lbl\">Repliche riparate</span><b>6.000+</b><span>al banco del laboratorio</span></div><p class=\"ds-tb-note\">*Valori dichiarati dal laboratorio.</p></div>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-tb{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);background:var(--paper);color:var(--ink);font-family:var(--sans);font-variant-numeric:tabular-nums}.ds-tb-cell{padding:16px 20px 18px;border-left:1px solid var(--rule);display:flex;flex-direction:column;gap:6px}.ds-tb-cell:first-child{border-left:0}.ds-tb-cell b{font:700 clamp(1.9rem,3vw,2.6rem)/1 var(--cond);letter-spacing:-.01em}.ds-tb-cell span:last-child{font-size:.92rem;color:var(--ink-2);line-height:1.35}.ds-lbl{font:400 .78rem/1.2 var(--cond);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}.ds-tb-note{grid-column:1/-1;margin:0;border-top:1px solid var(--rule);padding:8px 20px;font-size:.82rem;color:var(--ink-2)}"
+    },
+    {
+      "name": "Parts List",
+      "kind": "custom",
+      "refersTo": "bom-row-hover",
+      "description": "Services as a bill of materials with circled part numbers; rows tint Blue Wash on hover.",
+      "html": "<table class=\"ds-bom\"><thead><tr><th>Pos.</th><th>Servizio</th><th>Cosa comprende</th></tr></thead><tbody><tr><td><span class=\"ds-pn\">01</span></td><td>Preparazione</td><td>Dalla scelta dei componenti alla messa a punto finale.</td></tr><tr><td><span class=\"ds-pn\">02</span></td><td>Riparazione</td><td>Diagnosi, interventi meccanici ed elettronici, test.</td></tr></tbody></table>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-bom{width:100%;border-collapse:collapse;font:400 1.0625rem/1.6 var(--sans);color:var(--ink);background:var(--paper)}.ds-bom th{text-align:left;font:400 .78rem/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);padding:14px 16px 12px 0;border-bottom:1px solid var(--rule-2)}.ds-bom td{padding:20px 16px 20px 0;border-bottom:1px solid var(--rule);vertical-align:top}.ds-bom td:first-child{width:72px}.ds-bom td:nth-child(2){width:30%;font:700 1.35rem/1.25 var(--cond)}.ds-bom td:last-child{color:var(--ink-2)}.ds-bom tr{transition:background-color .2s}.ds-bom tbody tr:hover{background:var(--wash)}.ds-pn{display:inline-grid;place-items:center;width:34px;height:34px;border:1.4px solid var(--blue);border-radius:50%;font:700 .98rem/1 var(--cond);color:var(--blue);background:var(--paper)}"
+    },
+    {
+      "name": "Section Divider",
+      "kind": "custom",
+      "description": "Section header closed by a full-width dimension line with outward arrowheads.",
+      "html": "<div class=\"ds-sec\"><h2>Cosa facciamo al banco</h2><p>Dalla replica ferma da riparare alla parte progettata su specifica.</p></div>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-sec{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;padding-bottom:34px;position:relative;background:var(--paper);color:var(--ink)}.ds-sec h2{margin:0;font:700 clamp(2.1rem,3.6vw,3.25rem)/1 var(--cond);letter-spacing:-.01em;text-transform:uppercase}.ds-sec p{margin:0;color:var(--ink-2);font:400 1.0625rem/1.6 var(--sans)}.ds-sec::after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:14px;border-inline:1.5px solid var(--ink);background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M0 5 12 1v8Z' fill='%2313171a'/%3E%3C/svg%3E\") 2px 50%/12px 10px no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M12 5 0 1v8Z' fill='%2313171a'/%3E%3C/svg%3E\") calc(100% - 2px) 50%/12px 10px no-repeat,linear-gradient(var(--ink),var(--ink)) 50% 50%/100% 1.2px no-repeat}"
+    },
+    {
+      "name": "Exploded View Callout",
+      "kind": "custom",
+      "description": "Drawing conventions: ink part outlines with blue wash, blue dash-dot axis, blue leader to a circled number tag, condensed label.",
+      "html": "<svg class=\"ds-xv\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Callout example\"><line class=\"axis\" x1=\"8\" y1=\"110\" x2=\"312\" y2=\"110\"/><line class=\"guide\" x1=\"160\" y1=\"140\" x2=\"160\" y2=\"166\"/><rect class=\"ln wash\" x=\"100\" y=\"92\" width=\"120\" height=\"36\" rx=\"2\"/><line class=\"thin\" x1=\"112\" y1=\"102\" x2=\"208\" y2=\"102\"/><path class=\"leader\" d=\"M160 92 V58\"/><g class=\"tag\"><circle cx=\"160\" cy=\"44\" r=\"14\"/><text x=\"160\" y=\"44\">04</text></g><text class=\"lbl\" x=\"160\" y=\"16\" text-anchor=\"middle\">Pistone</text></svg>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-xv{display:block;width:100%;max-width:420px;background:linear-gradient(rgba(43,93,134,.06) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(43,93,134,.06) 1px,transparent 1px) 0 0/24px 24px,var(--paper)}.ds-xv .ln{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.ds-xv .thin{fill:none;stroke:var(--ink);stroke-width:1}.ds-xv .wash{fill:var(--wash)}.ds-xv .axis{fill:none;stroke:var(--blue);stroke-width:.9;stroke-dasharray:14 3 2 3}.ds-xv .guide{fill:none;stroke:var(--rule-2);stroke-width:.9;stroke-dasharray:3 4}.ds-xv .leader{fill:none;stroke:var(--blue);stroke-width:1.1}.ds-xv .tag circle{fill:var(--paper);stroke:var(--blue);stroke-width:1.4}.ds-xv .tag text{font:700 14px var(--cond);fill:var(--blue);text-anchor:middle;dominant-baseline:central}.ds-xv .lbl{font:400 15px var(--cond);letter-spacing:.06em;fill:var(--ink);text-transform:uppercase}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "White field, Guide Grey border, condensed label; blue border and ring on focus.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-n\">Nome</label><input id=\"ds-n\" type=\"text\" placeholder=\"Mario Rossi\"></div>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-field{display:grid;gap:6px;max-width:360px;padding:20px;background:var(--paper-2)}.ds-field label{font:400 .8rem/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}.ds-field input{width:100%;border:1px solid var(--rule-2);border-radius:2px;background:#fff;padding:12px 13px;font:400 1rem/1.6 var(--sans);color:var(--ink);caret-color:var(--blue);transition:border-color .2s,box-shadow .2s}.ds-field input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,93,134,.16)}.ds-field input:user-invalid{border-color:#a3322a}"
+    },
+    {
+      "name": "Contact Block",
+      "kind": "card",
+      "refersTo": "contact-call-panel",
+      "description": "Framed two-panel contact: phone as a spec figure with actions on Paper, form panel on Tracing Grey.",
+      "html": "<div class=\"ds-contact\"><div class=\"ds-call\"><h2>Parla con il tecnico</h2><a class=\"ds-phone\" href=\"#\">+39 328 013 3770</a><dl><dt>Email</dt><dd><a href=\"#\">assistenza@laboratoriocasella.it</a></dd><dt>Sede</dt><dd>Via del Progresso 12</dd></dl></div><div class=\"ds-write\"><h3>Preferisci scrivere?</h3><p>Modulo di contatto.</p></div></div>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-contact{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--ink);background:var(--paper);outline:1px solid var(--rule);outline-offset:-7px;color:var(--ink);font:400 1rem/1.6 var(--sans)}.ds-call{padding:clamp(28px,4vw,52px);display:grid;gap:22px;align-content:start;border-right:1px solid var(--ink)}.ds-call h2{margin:0;font:700 2.1rem/1 var(--cond);text-transform:uppercase;letter-spacing:-.01em}.ds-phone{font:700 clamp(2.2rem,4.4vw,3.6rem)/1 var(--cond);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}.ds-phone:hover{color:var(--blue)}.ds-call dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0;padding-top:20px;border-top:1px solid var(--rule);font-size:.98rem}.ds-call dt{font:400 .78rem/1.9 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}.ds-call dd{margin:0}.ds-call dd a{color:var(--blue);font-weight:700;text-decoration:none}.ds-call dd a:hover{text-decoration:underline;text-underline-offset:3px}.ds-write{padding:clamp(28px,4vw,52px);display:grid;gap:16px;align-content:start;background:var(--paper-2)}.ds-write h3{margin:0;font:700 1.6rem/1 var(--cond);text-transform:uppercase}.ds-write p{margin:0;color:var(--ink-2)}"
+    },
+    {
+      "name": "Mobile Call Bar",
+      "kind": "nav",
+      "refersTo": "callbar-call",
+      "description": "Phone-only fixed bottom bar: Call on blue, WhatsApp on paper.",
+      "html": "<nav class=\"ds-callbar\"><a href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z\"/></svg>Chiama</a><a href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 18.7Z\"/><path d=\"M9 9.5c.5 2.5 2.5 4.5 5 5\"/></svg>WhatsApp</a></nav>",
+      "css": ":root{--paper:#fbfbf8;--paper-2:#f1f3f1;--ink:#13171a;--ink-2:#434c53;--blue:#2b5d86;--blue-ink:#1f4767;--rule:#c9d3da;--rule-2:#9fb0bc;--wash:rgba(43,93,134,.09);--cond:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--sans:\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}.ds-callbar{display:grid;grid-template-columns:1fr 1fr;max-width:390px;border-top:1.5px solid var(--ink);background:var(--paper)}.ds-callbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;font:700 1.05rem/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink)}.ds-callbar a:first-child{background:var(--blue);color:#fff}.ds-callbar a:focus-visible{outline:2px solid var(--blue);outline-offset:-4px}.ds-callbar svg{width:18px;height:18px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Workshop Plate",
+    "overview": "**Creative North Star: \"The Workshop Plate\"**\n\nThe site is a sheet from a service manual. A warm drafting-paper ground carries ink line art and condensed technical lettering; one blueprint blue marks every callout, leader line and action. Content is organised the way a technical drawing is: a framed plate with a zone strip, a title block of spec values, a parts list with circled position numbers, and dimension lines that separate one section from the next.\n\nDensity is moderate and ruled. Columns are divided by hairlines rather than gaps, so the page reads as one continuous drawing sheet instead of floating cards. Everything is flat: depth comes from line weight (1.5px ink frames over 1px grey hairlines), never from shadow. Motion is a single idea: the exploded view assembles itself apart once on load, and only when the visitor has not asked for reduced motion.\n\nThe world refuses the category's dark tactical hero photo and card grid. The one photograph on the page is framed like a figure on the plate, captioned \"Fig. 2\", and lightly desaturated.",
+    "keyCharacteristics": [
+      "Drafting paper ground, ink line work, one blueprint blue accent.",
+      "Barlow Condensed for every label, heading, number and action; Barlow for running text; tabular figures throughout.",
+      "Frames and hairline cell dividers instead of cards; 2px corners at most on rectangles.",
+      "Circled part numbers, title-block cells, dimension-line dividers and an exploded-view SVG as the signature devices.",
+      "Calling the technician is always one tap away; on phones a fixed bar holds Call and WhatsApp."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Blueprint Blue is the only chromatic color in the interface. If something needs emphasis, it is blue, ink-weighted, or larger; never a second hue. Red and green exist only to report form state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-Means-Structure Rule",
+        "body": "Ink is for frames that hold content (plate, title block top rule, contact block, bench figure, footer top rule) at 1.5px; grey hairlines at 1px divide cells inside them. Swapping the two breaks the drawing's hierarchy.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed-Caps Rule",
+        "body": "Uppercase belongs to Barlow Condensed with positive tracking (0.04–0.12em). Body copy is never set in capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Figures are always tabular (`font-variant-numeric: tabular-nums` on body), so part numbers and spec values align like a drawing's schedule.",
+        "section": "typography"
+      },
+      {
+        "name": "The Double-Rule Rule",
+        "body": "A frame that holds a major block may get an inner hairline inset (6–7px) to read as a drawing border. Nothing gets a shadow to lift it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hairline Corner Rule",
+        "body": "No rectangle in the interface exceeds a 2px radius. Roundness means \"this is a numbered callout\", and only circles carry that meaning.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use Blueprint Blue for every action, link, callout and part number, and for nothing decorative.",
+      "Do separate columns with 1px Hairline rules and contain blocks with 1.5px Ink frames.",
+      "Do open every section with the dimension-line header (H2 left, intro right).",
+      "Do number listed items with the circled part-number device, two digits, matching the drawing's callouts.",
+      "Do set every label, heading, number and button in Barlow Condensed, uppercase labels tracked 0.04–0.12em.",
+      "Do keep a Call and a WhatsApp action within one tap on every viewport; on phones the fixed call bar carries them.",
+      "Do gate drawing motion behind `prefers-reduced-motion: no-preference`.",
+      "Do qualify declared performance figures with an asterisk note in the title block."
+    ],
+    "donts": [
+      "Don't add drop shadows or elevation; the only box-shadow is the input focus ring.",
+      "Don't round a rectangle beyond 2px or build rounded cards; circles are reserved for numbered callouts.",
+      "Don't introduce a second accent hue; red and green are for form state only.",
+      "Don't set body copy in uppercase or in the condensed face.",
+      "Don't use a dark tactical hero photograph or a card grid; photography appears framed and captioned as a figure."
+    ]
+  }
+}

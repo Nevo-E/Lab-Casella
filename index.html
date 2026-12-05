@@ -3,320 +3,372 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Laboratorio Casella — personalizzazione, preparazione, riparazione e produzione di componenti per ASG e softair.">
-  <link rel="icon" href="IMAGES/Logo-Icon.jpg" type="image/x-icon">   
-  <title>Laboratorio Casella — Airsoft Engineering</title>
-  <style>
-    :root{
-      --bg:#ffffff;
-      --panel:#ffffff;
-      --panel-2:#e8ecef;
-      --line:#d5dce1;
-      --text:#101416;
-      --muted:#69757d;
-      --accent:#8db7d1;
-      --accent-2:#6f9fbd;
-      --max:1180px;
-      --radius:18px;
-    }
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{background:radial-gradient(circle at 75% 5%,rgba(141,183,209,.09),transparent 28rem),radial-gradient(circle at 15% 35%,rgba(141,183,209,.035),transparent 25rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
-    .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:800}
-    .nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(255,255,255,.92);border-bottom:1px solid rgba(16,20,22,.10);backdrop-filter:blur(18px)}
-    .nav-inner{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
-    .brand{display:flex;align-items:center;justify-self:start;height:76px;overflow:hidden}
-    .brand-logo{display:block;width:auto;height:76px;max-height:76px;object-fit:contain;object-position:left center}
-    .nav-links{display:flex;align-items:center;justify-content:center;gap:28px;color:#58646c;font-size:.88rem}
-    .nav-links a:hover{color:var(--text)}
-    .nav-cta{justify-self:end;border:1px solid #9eb8c8;background:rgba(141,183,209,.08);color:var(--accent-2);padding:10px 15px;border-radius:10px;font-size:.82rem;font-weight:750}
-    .hero{min-height:820px;padding:170px 0 90px;display:grid;align-items:center;position:relative;overflow:hidden}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
-    h1{font-size:clamp(3.4rem,7vw,6.8rem);line-height:.9;letter-spacing:-.075em;max-width:800px;margin:18px 0 28px}
-    h1 span{color:var(--accent)}
-    .hero p{font-size:1.08rem;color:#5d6971;max-width:620px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-    .btn{padding:14px 19px;border-radius:11px;border:1px solid var(--line);font-weight:800;font-size:.88rem;transition:.2s}
-    .btn-primary{background:var(--accent);color:#10202a;border-color:var(--accent)}
-    .btn-primary:hover{background:var(--accent-2);transform:translateY(-2px)}
-    .btn-ghost:hover{border-color:#9eb0ba;background:#e8edf0}
-    .hero-art{min-height:500px;border:1px solid var(--line);border-radius:28px;position:relative;overflow:hidden;background:linear-gradient(135deg,transparent 30%,rgba(141,183,209,.08)),repeating-linear-gradient(135deg,rgba(16,20,22,.035) 0 1px,transparent 1px 10px),#e7ecef;box-shadow:0 30px 90px rgba(33,45,52,.14)}
-    .hero-art:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;border:1px solid rgba(111,159,189,.35);right:-120px;top:50px;box-shadow:0 0 0 45px rgba(111,159,189,.08),0 0 0 90px rgba(111,159,189,.04)}
-    .hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-    .hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(16,20,22,.08))}
-    .spec{position:absolute;z-index:2;bottom:22px;left:22px;right:22px;padding:15px 16px;border:1px solid rgba(16,20,22,.12);background:rgba(255,255,255,.82);backdrop-filter:blur(10px);display:flex;justify-content:space-between;gap:20px;border-radius:12px;font-size:.76rem;color:#5f6b72}
-    .spec strong{display:block;color:var(--text);font-size:.86rem}
-    section{padding:110px 0}
-    .section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:48px}
-    .section-head h2{font-size:clamp(2.1rem,4vw,3.6rem);letter-spacing:-.055em;line-height:1}
-    .section-head p{max-width:470px;color:var(--muted)}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-    .service{padding:30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:220px;background:rgba(255,255,255,.012)}
-    .service:hover{background:#e8edf0}
-    .num{color:var(--accent);font:800 .72rem ui-monospace,monospace}
-    .service h3{font-size:1.15rem;margin:35px 0 10px}
-    .service p{color:var(--muted);font-size:.91rem}
-    .engineering{background:#e8edf0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .eng-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
-    .eng-copy h2{font-size:clamp(2.5rem,5vw,4.7rem);letter-spacing:-.065em;line-height:.95;margin:16px 0 22px}
-    .eng-copy p{color:var(--muted);max-width:510px}
-    .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line)}
-    .metric{background:#e8edf0;padding:28px;min-height:145px}
-    .metric b{display:block;color:var(--accent);font-size:2rem;letter-spacing:-.05em}
-    .metric span{color:#66737b;font-size:.84rem}
-    .platforms{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-    .platform{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,#101310,#0c0e0d);color:#fff}
-    .platform-tag{display:inline-block;border:1px solid #9db6c5;color:var(--accent);padding:5px 8px;border-radius:6px;font-size:.65rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-    .platform h3{font-size:1.35rem;margin:22px 0 9px}
-    .platform p{color:#aeb8bd;font-size:.9rem}
-    .platform ul{list-style:none;margin-top:18px;color:#aeb8bd;font-size:.82rem;display:grid;gap:7px}
-    .platform li:before{content:"—";color:var(--accent);margin-right:8px}
-    .speed{position:relative;overflow:hidden}
-    .speed-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .speed-card{padding:42px;border-radius:var(--radius);min-height:350px;border:1px solid var(--line);background:radial-gradient(circle at 85% 15%,rgba(141,183,209,.12),transparent 30%),#101310;color:#fff}
-    .speed-card h2{font-size:clamp(2.3rem,4vw,4rem);letter-spacing:-.06em;line-height:.95;margin:14px 0 20px}
-    .speed-card p{color:#aeb8bd;max-width:520px}
-    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}
-    .chip{border:1px solid #61737e;border-radius:99px;padding:7px 10px;color:#aeb8bd;font-size:.72rem}
-    .training{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
-    .training h2{font-size:clamp(2.3rem,4vw,4rem);letter-spacing:-.06em;line-height:.95;margin-top:15px}
-    .levels{display:grid;gap:1px;background:var(--line)}
-    .level{background:#ffffff;padding:25px;display:grid;grid-template-columns:100px 1fr;gap:25px}
-    .level b{color:var(--accent);font-size:.8rem}
-    .level h3{font-size:1.1rem;margin-bottom:7px}
-    .level p{color:var(--muted);font-size:.86rem}
-    .contact{padding-bottom:80px}
-    .contact-box{border:1px solid #9eb8c8;background:linear-gradient(135deg,rgba(141,183,209,.18),rgba(255,255,255,.8));padding:55px;border-radius:24px;display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
-    .contact-box h2{font-size:clamp(2.3rem,5vw,4.5rem);letter-spacing:-.065em;line-height:.92}
-    .contact-box p{color:var(--muted);margin-top:15px}
-    .contact-info{padding-top:5px}
-    .contact-form{display:grid;gap:14px}
-    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .form-field{display:grid;gap:7px}
-    .form-field label{font-size:.76rem;font-weight:800;color:#4f5b62;text-transform:uppercase;letter-spacing:.08em}
-    .form-field input,.form-field textarea{width:100%;border:1px solid #c5d0d6;background:rgba(255,255,255,.9);border-radius:10px;padding:13px 14px;font:inherit;font-size:.9rem;color:var(--text);outline:none;transition:.2s}
-    .form-field textarea{min-height:145px;resize:vertical}
-    .form-field input:focus,.form-field textarea:focus{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(141,183,209,.18)}
-    .contact-form .btn{cursor:pointer;font-family:inherit}
-    .contact-direct{margin-top:22px;display:grid;gap:7px;font-size:.82rem;color:var(--muted)}
-    .contact-direct a{color:var(--accent-2);font-weight:750}
-    footer{border-top:1px solid var(--line);padding:28px 0;color:#737e85;font-size:.76rem}
-    .footer-inner{display:flex;justify-content:space-between;gap:20px}
-    .mobile-toggle{display:none}
-    .contact-map{
-      margin-top:18px;
-      border:1px solid #9eb8c8;
-      border-radius:24px;
-      overflow:hidden;
-      height:420px;
-      background:#e8ecef;
-    }
-    
-    .contact-map iframe{
-      display:block;
-      width:100%;
-      height:100%;
-      border:0;
-    }
-    @media(max-width:850px){
-      .nav-inner{display:flex;justify-content:space-between}
-      .nav-links{display:none}.mobile-toggle{display:block;border:0;background:none;color:var(--text);font-size:1.3rem}
-      .hero{min-height:auto;padding-top:135px}.hero-grid,.eng-grid,.training{grid-template-columns:1fr}
-      .hero-art{min-height:400px}.services{grid-template-columns:1fr 1fr}.platforms,.speed-grid{grid-template-columns:1fr}
-      .section-head{display:block}.section-head p{margin-top:18px}.contact-box{display:block}
-    }
-    @media(max-width:560px){
-      .contact-map{height:320px}
-      .wrap{width:min(calc(100% - 28px),var(--max))}
-      .nav-cta{display:none}.hero{padding-bottom:55px}h1{font-size:3.45rem}
-      section{padding:75px 0}.services{grid-template-columns:1fr}.service{min-height:180px}
-      .metrics{grid-template-columns:1fr}.speed-card{padding:28px}.level{grid-template-columns:1fr;gap:7px}
-      .contact-box{padding:32px}.form-row{grid-template-columns:1fr}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}
-    }
-  </style>
+  <title>Laboratorio Casella — Preparazioni speedsoft e riparazioni ASG a Vigonza (PD)</title>
+  <meta name="description" content="Laboratorio tecnico ASG a Vigonza (Padova): preparazioni speedsoft, riparazioni, personalizzazioni, componenti custom ed elettronica. Chiama o scrivi su WhatsApp al +39 328 013 3770.">
+  <meta name="theme-color" content="#fbfbf8">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Laboratorio Casella — Preparazioni speedsoft e riparazioni ASG">
+  <meta property="og:description" content="Motore, ingranaggi, gruppo aria, hop-up ed elettronica messi a punto insieme. Vigonza (PD).">
+  <link rel="icon" href="IMAGES/Logo-Icon.jpg" type="image/jpeg">
+  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Laboratorio Casella",
+    "legalName": "Laboratorio Casella di Casella Matteo",
+    "description": "Laboratorio tecnico per ASG: preparazioni speedsoft, riparazioni, personalizzazioni, componenti custom, elettronica, officina mobile e formazione.",
+    "image": "IMAGES/Img-Hero-Lab-Casella.webp",
+    "logo": "IMAGES/Logo-Lab-Casella-removebg-preview.png",
+    "telephone": "+393280133770",
+    "email": "assistenza@laboratoriocasella.it",
+    "vatID": "IT05284480281",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via del Progresso 12",
+      "postalCode": "35010",
+      "addressLocality": "Vigonza",
+      "addressRegion": "PD",
+      "addressCountry": "IT"
+    },
+    "geo": {"@type": "GeoCoordinates", "latitude": 45.436156, "longitude": 11.958885},
+    "areaServed": "IT"
+  }
+  </script>
 </head>
 <body>
-  <nav class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top"><img class="brand-logo" src="IMAGES/Logo-Lab-Casella-removebg-preview.png" alt="Laboratorio Casella"></a>
-      <div class="nav-links">
-        <a href="#servizi">Servizi</a>
-        <a href="#engineering">Engineering</a>
-        <a href="#speedsoft">Speedsoft</a>
-        <a href="#formazione">Formazione</a>
-      </div>
-      <a class="nav-cta" href="#contatti">Richiedi assistenza</a>
-      <button class="mobile-toggle" aria-label="Menu">☰</button>
-    </div>
-  </nav>
+  <header class="nav">
+    <nav class="sheet nav-inner" aria-label="Principale">
+      <a class="brand" href="#top" aria-label="Laboratorio Casella, inizio pagina"><img src="IMAGES/Logo-Lab-Casella-removebg-preview.png" alt="Laboratorio Casella" width="330" height="80"></a>
+      <ul class="nav-links">
+        <li><a href="#speedsoft">Speedsoft</a></li>
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#piattaforme">Piattaforme</a></li>
+        <li><a href="#formazione">Formazione</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
+      <a class="btn btn-primary" href="tel:+393280133770"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Chiama</a>
+    </nav>
+  </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow">Airsoft engineering · Vigonza, Padova</div>
-          <h1>Non una replica.<br><span>Una preparazione.</span></h1>
-          <p>Personalizzazione, preparazione, riparazione e sviluppo di componenti per ASG. Esperienza tecnica, ricerca e sviluppo e attenzione maniacale al risultato.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#contatti">Parla con il laboratorio</a>
-            <a class="btn btn-ghost" href="#servizi">Scopri i servizi</a>
+    <div class="sheet">
+      <div class="plate">
+        <div class="zones" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>Preparazioni ASG calcolate pezzo per pezzo</h1>
+            <p class="lead">Laboratorio tecnico a Vigonza (PD) per speedsoft, riparazioni e componenti custom. Motore, ingranaggi, gruppo aria, hop-up ed elettronica vengono messi a punto insieme, intorno a come giochi.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" id="hero-call" href="tel:+393280133770"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Chiama il laboratorio</a>
+              <a class="btn btn-line" href="https://wa.me/393280133770" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5"/></svg>Scrivi su WhatsApp</a>
+            </div>
+            <div class="hero-addr">
+              <span>Via del Progresso 12 · 35010 Vigonza (PD)</span>
+              <span>+39 328 013 3770 · <a href="mailto:assistenza@laboratoriocasella.it">assistenza@laboratoriocasella.it</a></span>
+            </div>
           </div>
+
+          <figure class="hero-draw">
+            <svg class="xv" viewBox="0 0 780 480" role="img" aria-labelledby="xv-t xv-d">
+              <title id="xv-t">Vista esplosa schematica di una replica AEG</title>
+              <desc id="xv-d">Schema illustrativo dei componenti che il laboratorio mette a punto insieme: 01 motore, 02 ingranaggi, 03 spessoramento, 04 pistone, 05 gruppo aria, 06 hop-up, 07 canna, 08 elettronica.</desc>
+              <defs>
+                <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#13171a" stroke-width="1"/></pattern>
+                <marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5 10 5 0 8.5Z" fill="#434c53"/></marker>
+              </defs>
+
+              <!-- axes -->
+              <line class="axis" x1="8" y1="130" x2="772" y2="130"/>
+              <line class="axis" x1="604" y1="232" x2="604" y2="428"/>
+              <line class="guide" x1="200" y1="160" x2="200" y2="272"/>
+              <line class="guide" x1="604" y1="232" x2="450" y2="290"/>
+
+              <!-- 1: spring guide + spring -->
+              <g class="part p1">
+                <rect class="ln wash" x="18" y="118" width="14" height="24" rx="1"/>
+                <line class="ln" x1="32" y1="130" x2="118" y2="130"/>
+                <polyline class="ln" points="36,130 40,120 48,140 56,120 64,140 72,120 80,140 88,120 96,140 104,120 112,140 116,130"/>
+              </g>
+              <!-- 2: piston -->
+              <g class="part p2">
+                <rect class="ln wash" x="136" y="112" width="108" height="36" rx="2"/>
+                <rect class="ln" x="244" y="106" width="12" height="48" rx="1.5"/>
+                <line class="teeth" x1="146" y1="151.5" x2="236" y2="151.5" stroke-dasharray="5 5"/>
+                <line class="thin" x1="150" y1="122" x2="236" y2="122"/>
+              </g>
+              <!-- 3: cylinder -->
+              <g class="part p3">
+                <rect class="ln" x="276" y="104" width="142" height="52" rx="1"/>
+                <rect class="hatch" x="276" y="104" width="142" height="7"/>
+                <rect class="hatch" x="276" y="149" width="142" height="7"/>
+                <line class="thin" x1="276" y1="111" x2="418" y2="111"/>
+                <line class="thin" x1="276" y1="149" x2="418" y2="149"/>
+                <circle class="ln" cx="300" cy="130" r="4"/>
+              </g>
+              <!-- 4: cylinder head -->
+              <g class="part p4">
+                <rect class="ln wash" x="434" y="106" width="16" height="48" rx="1.5"/>
+                <rect class="ln" x="450" y="121" width="14" height="18"/>
+              </g>
+              <!-- 5: nozzle -->
+              <g class="part p5">
+                <rect class="ln" x="482" y="121" width="38" height="18" rx="2"/>
+                <line class="thin" x1="482" y1="126" x2="520" y2="126"/>
+                <line class="thin" x1="482" y1="134" x2="520" y2="134"/>
+              </g>
+              <!-- 6: hop-up + barrel -->
+              <g class="part p6">
+                <rect class="ln wash" x="540" y="110" width="62" height="40" rx="2"/>
+                <circle class="ln" cx="571" cy="103" r="7"/>
+                <line class="thin" x1="566" y1="103" x2="576" y2="103"/>
+                <rect class="ln" x="618" y="123" width="148" height="14" rx="1"/>
+                <line class="thin" x1="618" y1="128" x2="766" y2="128"/>
+                <line class="thin" x1="618" y1="132" x2="766" y2="132"/>
+                <line class="thin" x1="618" y1="172" x2="766" y2="172" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <line class="thin" x1="618" y1="140" x2="618" y2="178"/>
+                <line class="thin" x1="766" y1="140" x2="766" y2="178"/>
+                <text class="dim" x="692" y="192" text-anchor="middle">DISTANZA UTILE 64–68 m*</text>
+              </g>
+
+              <!-- gears -->
+              <g class="part g1">
+                <path class="teeth" d="M154 320 A46 46 0 0 1 246 320" stroke-dasharray="4.6 4.6"/>
+                <circle class="ln wash" cx="200" cy="320" r="42"/>
+                <circle class="ln" cx="200" cy="320" r="10"/>
+                <circle class="thin" cx="200" cy="320" r="3"/>
+                <path class="thin" d="M170 330 A30 30 0 0 0 230 330"/>
+              </g>
+              <g class="part g2">
+                <circle class="teeth" cx="330" cy="320" r="38" stroke-dasharray="4 4"/>
+                <circle class="ln wash" cx="330" cy="320" r="34"/>
+                <circle class="teeth" cx="330" cy="320" r="14" stroke-dasharray="3 3" style="stroke-width:5"/>
+                <circle class="thin" cx="330" cy="320" r="3"/>
+                <rect class="ln" x="378" y="300" width="3" height="40"/>
+                <rect class="ln" x="385" y="300" width="3" height="40"/>
+                <rect class="ln" x="392" y="300" width="3" height="40"/>
+              </g>
+              <g class="part g3">
+                <circle class="teeth" cx="460" cy="320" r="34" stroke-dasharray="3.6 3.6"/>
+                <circle class="ln wash" cx="460" cy="320" r="30"/>
+                <circle class="hatch" cx="460" cy="320" r="18"/>
+                <circle class="ln" cx="460" cy="320" r="18"/>
+                <circle class="ln" cx="460" cy="320" r="6" style="fill:#fbfbf8"/>
+              </g>
+
+              <!-- motor -->
+              <g class="part g2">
+                <rect class="ln" x="599" y="248" width="10" height="22"/>
+                <line class="teeth" x1="604" y1="250" x2="604" y2="268" stroke-dasharray="2.4 2.4" style="stroke-width:14"/>
+                <rect class="ln wash" x="572" y="272" width="64" height="128" rx="4"/>
+                <line class="thin" x1="572" y1="300" x2="636" y2="300"/>
+                <rect class="ln" x="578" y="400" width="52" height="14" rx="1.5"/>
+              </g>
+              <!-- electronics -->
+              <g class="part g3">
+                <rect class="ln wash" x="676" y="318" width="80" height="44" rx="2"/>
+                <rect class="ln" x="688" y="328" width="18" height="14"/>
+                <rect class="ln" x="714" y="328" width="12" height="12"/>
+                <rect class="ln" x="732" y="328" width="12" height="12"/>
+                <path class="thin" d="M676 352 C650 352 652 410 630 410"/>
+                <path class="thin" d="M676 357 C656 357 660 404 630 404"/>
+                <text class="dim" x="716" y="380" text-anchor="middle">RISPOSTA &lt; 30 ms*</text>
+              </g>
+
+              <!-- callouts -->
+              <g>
+                <path class="leader" d="M196 112 V66"/>
+                <path class="leader" d="M346 104 V66"/>
+                <path class="leader" d="M571 96 V66"/>
+                <path class="leader" d="M700 123 V66"/>
+                <path class="leader" d="M200 362 V426"/>
+                <path class="leader" d="M388 340 V426"/>
+                <path class="leader" d="M604 414 V426"/>
+                <path class="leader" d="M716 386 V426"/>
+              </g>
+              <g class="tag"><circle cx="196" cy="52" r="14"/><text x="196" y="52">04</text></g>
+              <g class="tag"><circle cx="346" cy="52" r="14"/><text x="346" y="52">05</text></g>
+              <g class="tag"><circle cx="571" cy="52" r="14"/><text x="571" y="52">06</text></g>
+              <g class="tag"><circle cx="700" cy="52" r="14"/><text x="700" y="52">07</text></g>
+              <g class="tag"><circle cx="200" cy="440" r="14"/><text x="200" y="440">02</text></g>
+              <g class="tag"><circle cx="388" cy="440" r="14"/><text x="388" y="440">03</text></g>
+              <g class="tag"><circle cx="604" cy="440" r="14"/><text x="604" y="440">01</text></g>
+              <g class="tag"><circle cx="716" cy="440" r="14"/><text x="716" y="440">08</text></g>
+              <g class="lbl" text-anchor="middle">
+                <text x="196" y="22">Pistone</text>
+                <text x="346" y="22">Gruppo aria</text>
+                <text x="571" y="22">Hop-up</text>
+                <text x="700" y="22">Canna</text>
+                <text x="200" y="474">Ingranaggi</text>
+                <text x="388" y="474">Spessoramento</text>
+                <text x="604" y="474">Motore</text>
+                <text x="716" y="474">Elettronica</text>
+              </g>
+            </svg>
+            <figcaption><span class="cell-label">Tav. 1 · Sistema AEG, vista esplosa</span><span class="cell-label">Schema illustrativo</span></figcaption>
+          </figure>
         </div>
-        <div class="hero-art" aria-label="Laboratorio Casella — immagine hero">
-          <img class="hero-image" src="IMAGES/Img-Hero-Lab-Casella.webp" alt="Laboratorio Casella">
-          <div class="spec"><div><strong>LABORATORIO CASELLA</strong>Technical airsoft division</div><div><strong>ASG / CUSTOM</strong>Engineering & service</div></div>
+
+        <div class="titleblock">
+          <div class="tb-cell"><span class="cell-label">Risposta al singolo*</span><b>&lt; 30 ms</b><span>su preparazioni speedsoft</span></div>
+          <div class="tb-cell"><span class="cell-label">Distanza utile*</span><b>64–68 m</b><span>in funzione della configurazione</span></div>
+          <div class="tb-cell"><span class="cell-label">Repliche riparate</span><b>6.000+</b><span>al banco del laboratorio</span></div>
+          <div class="tb-cell"><span class="cell-label">Esperienza</span><b>17 · 26 anni</b><span>in airsoft · in elettronica</span></div>
+          <p class="tb-note">*Valori dichiarati dal laboratorio; cambiano con piattaforma, componenti e messa a punto.</p>
         </div>
       </div>
-    </section>
 
-    <section id="servizi">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="eyebrow">01 / Servizi</div><h2>Dal problema<br>alla soluzione.</h2></div>
-          <p>Un laboratorio tecnico per chi vuole una replica affidabile, personalizzata o preparata secondo un obiettivo preciso.</p>
+      <section id="speedsoft" aria-labelledby="h-speed">
+        <div class="sec-head">
+          <h2 id="h-speed">Preparazioni speedsoft su misura</h2>
+          <p>Si parte da come giochi: piattaforma, scenario e stile. Meccanica ed elettronica vengono scelte e calcolate su quello, poi provate al banco.</p>
         </div>
-        <div class="services">
-          <article class="service"><span class="num">01</span><h3>Preparazione</h3><p>Preparazioni ad alte prestazioni su piattaforme airsoft, dalla scelta dei componenti alla messa a punto finale.</p></article>
-          <article class="service"><span class="num">02</span><h3>Riparazione</h3><p>Diagnosi, interventi meccanici ed elettronici, verifica dei componenti e test della replica.</p></article>
-          <article class="service"><span class="num">03</span><h3>Personalizzazione</h3><p>Verniciatura, marcatura laser, stippling e lavorazioni dedicate per rendere ogni replica realmente propria.</p></article>
-          <article class="service"><span class="num">04</span><h3>Componenti custom</h3><p>Produzione e sviluppo di parti dedicate, upgrade e soluzioni realizzate secondo specifiche esigenze.</p></article>
-          <article class="service"><span class="num">05</span><h3>Elettronica</h3><p>Installazione e configurazione di sistemi elettronici per il controllo e la gestione della replica.</p></article>
-          <article class="service"><span class="num">06</span><h3>Officina mobile</h3><p>Assistenza tecnica direttamente sul campo, pensata per ridurre i tempi e riportare rapidamente la replica operativa.</p></article>
+        <div class="speed">
+          <div class="speed-body">
+            <p>Ogni preparazione è sviluppata insieme al giocatore. Le otto parti della Tav. 1 sono trattate come un unico sistema: cambiare un pezzo cambia il comportamento degli altri.</p>
+            <ol class="legend" aria-label="Legenda della Tav. 1">
+              <li><span class="pn">01</span>Motore</li><li><span class="pn">05</span>Gruppo aria</li>
+              <li><span class="pn">02</span>Ingranaggi</li><li><span class="pn">06</span>Hop-up</li>
+              <li><span class="pn">03</span>Spessoramento</li><li><span class="pn">07</span>Canna</li>
+              <li><span class="pn">04</span>Pistone</li><li><span class="pn">08</span>Elettronica</li>
+            </ol>
+            <ul class="materials" aria-label="Materiali e lavorazioni">
+              <li>Meccanica custom</li><li>Carbon</li><li>CarbonKevlar</li><li>Titanium fiber</li>
+            </ul>
+            <div><a class="btn btn-primary" href="#contatti">Parla del tuo progetto</a></div>
+          </div>
+          <ol class="steps">
+            <li><h3>Analisi della richiesta</h3><p>Cosa usi, dove giochi e cosa vuoi cambiare nel comportamento della replica.</p></li>
+            <li><h3>Scelta di parti ed elettronica</h3><p>Componenti, materiali e sistema di controllo scelti per l'obiettivo concordato.</p></li>
+            <li><h3>Calcoli e meccanica</h3><p>Spessoramento e gruppo aria calcolati sulla configurazione scelta.</p></li>
+            <li><h3>Assemblaggio e test finale</h3><p>La replica viene montata e provata prima della riconsegna.</p></li>
+          </ol>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="engineering" id="engineering">
-      <div class="wrap eng-grid">
-        <div class="eng-copy">
-          <div class="eyebrow">02 / Engineering</div>
-          <h2>La prestazione nasce dalla meccanica.</h2>
-          <p>La Divisione Innovazione Tecnologica sviluppa e seleziona soluzioni per migliorare il comportamento delle repliche. Spessoramento, gruppo aria, pistone, ingranaggi, motore, canna, hop-up ed elettronica vengono considerati come un sistema unico.</p>
+      <section id="servizi" aria-labelledby="h-serv">
+        <div class="sec-head">
+          <h2 id="h-serv">Cosa facciamo al banco</h2>
+          <p>Dalla replica ferma da riparare alla parte progettata su specifica.</p>
         </div>
-        <div class="metrics">
-          <div class="metric"><b>6.000+</b><span>repliche riparate dichiarate</span></div>
-          <div class="metric"><b>17 anni</b><span>di esperienza nel settore airsoft dichiarata</span></div>
-          <div class="metric"><b>26 anni</b><span>di esperienza nel settore elettronico dichiarata</span></div>
-          <div class="metric"><b>D.I.T.</b><span>Divisione Innovazione Tecnologica</span></div>
-        </div>
-      </div>
-    </section>
+        <table class="bom">
+          <thead><tr><th scope="col">Pos.</th><th scope="col">Servizio</th><th scope="col">Cosa comprende</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td>Preparazione</td><td>Preparazioni ad alte prestazioni su piattaforme airsoft, dalla scelta dei componenti alla messa a punto finale.</td></tr>
+            <tr><td>02</td><td>Riparazione</td><td>Diagnosi, interventi meccanici ed elettronici, verifica dei componenti e test della replica.</td></tr>
+            <tr><td>03</td><td>Personalizzazione</td><td>Verniciatura, marcatura laser, stippling e lavorazioni dedicate.</td></tr>
+            <tr><td>04</td><td>Componenti custom</td><td>Produzione e sviluppo di parti dedicate e upgrade realizzati su specifica.</td></tr>
+            <tr><td>05</td><td>Elettronica</td><td>Installazione e configurazione di sistemi elettronici di controllo della replica.</td></tr>
+            <tr><td>06</td><td>Officina mobile</td><td>Assistenza tecnica direttamente sul campo, per rimettere in gioco la replica in fretta.</td></tr>
+          </tbody>
+        </table>
+        <figure class="bench">
+          <img src="IMAGES/Img-Hero-Lab-Casella.webp" alt="Una replica AEG verniciata in rosso e grigio sul banco di lavoro, con gearbox, canna, molle e altri componenti smontati intorno" width="780" height="733" loading="lazy">
+          <figcaption>
+            <div>
+              <h3 style="margin:0 0 10px">Divisione Innovazione Tecnologica</h3>
+              <p>La D.I.T. del laboratorio sviluppa e seleziona soluzioni per migliorare il comportamento delle repliche, e produce le parti che il catalogo standard non offre.</p>
+              <span class="cell-label fig">Fig. 2 · Dal banco del laboratorio</span>
+            </div>
+            <a class="btn btn-line" href="#contatti">Chiedi una parte su specifica</a>
+          </figcaption>
+        </figure>
+      </section>
 
-    <section>
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="eyebrow">03 / Piattaforme</div><h2>Ogni piattaforma<br>ha la sua logica.</h2></div>
-          <p>Il laboratorio documenta interventi e preparazioni su differenti piattaforme e sistemi, inclusi AEG, GBB e repliche dedicate allo speedsoft.</p>
+      <section id="piattaforme" aria-labelledby="h-plat">
+        <div class="sec-head">
+          <h2 id="h-plat">Piattaforme seguite</h2>
+          <p>Interventi su AEG, GBB ed elettronica di controllo, più parti sviluppate su richiesta.</p>
         </div>
-        <div class="platforms">
-          <article class="platform"><span class="platform-tag">AEG</span><h3>Meccanica & performance</h3><p>Interventi su gearbox e componentistica per costruire un sistema coerente con l'obiettivo di utilizzo.</p><ul><li>Gearbox e ingranaggi</li><li>Gruppo aria e pistone</li><li>Motore e spessoramento</li><li>Canna e hop-up</li></ul></article>
-          <article class="platform"><span class="platform-tag">GBB</span><h3>Gas blowback</h3><p>Servizi e componenti dedicati anche a piattaforme GBB, con lavorazioni e ricambi specifici.</p><ul><li>Tokyo Marui MP7A1 GBB</li><li>Componenti rinforzati</li><li>Ripristino e manutenzione</li><li>Personalizzazioni</li></ul></article>
-          <article class="platform"><span class="platform-tag">ELETTRONICA</span><h3>Leviathan / controllo</h3><p>Installazione e configurazione di sistemi di controllo elettronico per ASG compatibili.</p><ul><li>V2 / V3</li><li>NGRS</li><li>EVO Scorpion</li><li>Configurazione tramite app</li></ul></article>
-          <article class="platform"><span class="platform-tag">CUSTOM</span><h3>Parti su specifica</h3><p>Quando il componente standard non basta, il laboratorio sviluppa soluzioni dedicate al progetto.</p><ul><li>Parti upgrade</li><li>Componenti su misura</li><li>Materiali compositi</li><li>Prototipazione</li></ul></article>
+        <div class="plat">
+          <article><h3><span class="code">AEG</span>Meccanica e prestazioni</h3><p>Interventi su gearbox e componenti per costruire un sistema coerente con l'uso.</p><ul><li>Gearbox e ingranaggi</li><li>Gruppo aria e pistone</li><li>Motore e spessoramento</li><li>Canna e hop-up</li></ul></article>
+          <article><h3><span class="code">GBB</span>Gas blowback</h3><p>Servizi, lavorazioni e ricambi specifici per piattaforme GBB.</p><ul><li>Tokyo Marui MP7A1 GBB</li><li>Componenti rinforzati</li><li>Ripristino e manutenzione</li><li>Personalizzazioni</li></ul></article>
+          <article><h3><span class="code">ELE</span>Leviathan e controllo</h3><p>Installazione e configurazione di sistemi di controllo per ASG compatibili.</p><ul><li>V2 / V3</li><li>NGRS</li><li>EVO Scorpion</li><li>Configurazione tramite app</li></ul></article>
+          <article><h3><span class="code">CST</span>Parti su specifica</h3><p>Quando il componente standard non basta, la parte si sviluppa sul progetto.</p><ul><li>Parti upgrade</li><li>Componenti su misura</li><li>Materiali compositi</li><li>Prototipazione</li></ul></article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="speed" id="speedsoft">
-      <div class="wrap speed-grid">
-        <div class="speed-card">
-          <div class="eyebrow">04 / Speedsoft</div>
-          <h2>Fast response.<br>Real control.</h2>
-          <p>Preparazioni meccaniche ed elettroniche dedicate allo speedsoft, sviluppate insieme al giocatore in base a stile, piattaforma e scenario di utilizzo.</p>
-          <div class="chips"><span class="chip">Custom mechanics</span><span class="chip">Carbon</span><span class="chip">CarbonKevlar</span><span class="chip">Titanium fiber</span></div>
-        </div>
-        <div class="speed-card">
-          <div class="eyebrow">Performance</div>
-          <h2>Costruita<br>intorno a te.</h2>
-          <p>Il sito del laboratorio documenta preparazioni con risposta al singolo dichiarata sotto i 30 ms e distanze utili dichiarate nell'ordine di 64–68 metri, in funzione della configurazione.</p>
-          <div class="actions"><a class="btn btn-primary" href="#contatti">Configura il tuo progetto</a></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="formazione">
-      <div class="wrap training">
-        <div>
-          <div class="eyebrow">05 / Formazione</div>
-          <h2>Capire la replica.<br>Non solo usarla.</h2>
-          <p style="color:var(--muted);margin-top:22px;max-width:430px">Percorsi tecnici pensati per chi vuole imparare manutenzione, diagnosi e preparazione delle ASG.</p>
+      <section id="formazione" aria-labelledby="h-form">
+        <div class="sec-head">
+          <h2 id="h-form">Corsi tecnici</h2>
+          <p>Per chi vuole capire la propria replica: manutenzione, diagnosi e preparazione, su tre livelli.</p>
         </div>
         <div class="levels">
-          <div class="level"><b>BASIC</b><div><h3>Fai da te / meccanico di squadra</h3><p>Verifiche preliminari, identificazione dei problemi, spessoramento base, hop-up, riassemblaggio e test.</p></div></div>
-          <div class="level"><b>MEDIUM</b><div><h3>Riparazione</h3><p>Diagnosi e interventi più completi, inclusi spessoramento con relativi calcoli e verifica dei componenti.</p></div></div>
-          <div class="level"><b>PRO</b><div><h3>Custom ad alte prestazioni</h3><p>Analisi della richiesta, scelta delle parti e dell'elettronica, calcoli, meccanica, assemblaggio e test finale.</p></div></div>
+          <article><div class="level-bar" aria-hidden="true"><i class="on"></i><i></i><i></i></div><h3>Basic · Fai da te e meccanico di squadra</h3><p>Verifiche preliminari, identificazione dei problemi, spessoramento base, hop-up, riassemblaggio e test.</p></article>
+          <article><div class="level-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div><h3>Medium · Riparazione</h3><p>Diagnosi e interventi più completi, con spessoramento, relativi calcoli e verifica dei componenti.</p></article>
+          <article><div class="level-bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><h3>Pro · Custom ad alte prestazioni</h3><p>Analisi della richiesta, scelta di parti ed elettronica, calcoli, meccanica, assemblaggio e test finale.</p></article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="contact" id="contatti">
-      <div class="wrap">
-        <div class="contact-box">
-          <div class="contact-info">
-            <div class="eyebrow">06 / Contatti</div>
-            <h2>Hai un progetto<br>in mente?</h2>
-            <p>Descrivici la replica, il problema o il risultato che vuoi ottenere.</p>
-            <div class="contact-direct">
-              <a href="mailto:nevoljicettore@gmail.com">nevoljicettore@gmail.com</a>
-              <a href="tel:+393280133770">+39 328 013 3770</a>
+      <section id="contatti" aria-labelledby="h-cont">
+        <div class="contact">
+          <div class="call">
+            <h2 id="h-cont">Parla con il tecnico</h2>
+            <p class="muted">Racconta la replica e il risultato che cerchi. Il modo più veloce è una telefonata o un messaggio WhatsApp.</p>
+            <a class="phone" href="tel:+393280133770">+39 328 013 3770</a>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+393280133770"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Chiama</a>
+              <a class="btn btn-line" href="https://wa.me/393280133770" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5"/></svg>WhatsApp</a>
             </div>
+            <dl>
+              <dt>Email</dt><dd><a href="mailto:assistenza@laboratoriocasella.it">assistenza@laboratoriocasella.it</a></dd>
+              <dt>Sede</dt><dd>Via del Progresso 12<br>35010 Vigonza (PD)</dd>
+            </dl>
           </div>
-          <form class="contact-form" id="contact-form">
-            <div class="form-row">
-              <div class="form-field">
-                <label for="nome">Nome</label>
-                <input id="nome" name="Nome" type="text" autocomplete="name" required>
+          <div class="write">
+            <h3>Preferisci scrivere?</h3>
+            <form class="form" id="contact-form" novalidate>
+              <div class="row">
+                <div class="field"><label for="nome">Nome</label><input id="nome" name="Nome" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" autocomplete="email" required></div>
               </div>
-              <div class="form-field">
-                <label for="email">Email</label>
-                <input id="email" name="Email" type="email" autocomplete="email" required>
-              </div>
-            </div>
-            <div class="form-field">
-              <label for="oggetto">Oggetto</label>
-              <input id="oggetto" name="Oggetto" type="text" required>
-            </div>
-            <div class="form-field">
-              <label for="messaggio">Messaggio</label>
-              <textarea id="messaggio" name="Messaggio" placeholder="Descrivi la replica, il problema o il progetto..." required></textarea>
-            </div>
-            <div class="privacy-check" style="display:flex;align-items:flex-start;gap:9px;font-size:.82rem;color:var(--muted)">
-              <input id="privacy" name="privacy" type="checkbox" required style="margin-top:5px;accent-color:var(--accent-2)">
-              <label for="privacy">Dichiaro di aver letto l'<a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color:var(--accent-2);text-decoration:underline;font-weight:750">informativa privacy</a>.</label>
-            </div>
-            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0"><button class="btn btn-primary" id="contact-submit" type="submit">Invia richiesta</button><p id="form-status" role="status" aria-live="polite" style="margin-top:4px;font-size:.84rem;color:var(--muted)"></p>
-          </form>
+              <div class="field"><label for="oggetto">Oggetto</label><input id="oggetto" name="Oggetto" type="text" placeholder="Es. preparazione speedsoft, riparazione gearbox" required></div>
+              <div class="field"><label for="messaggio">Messaggio</label><textarea id="messaggio" name="Messaggio" placeholder="Modello della replica, problema o risultato che vuoi ottenere" required></textarea></div>
+              <div class="consent"><input id="privacy" name="privacy" type="checkbox" required><label for="privacy">Ho letto l'<a href="privacy.html">informativa privacy</a>.</label></div>
+              <input class="hp" type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div><button class="btn btn-primary" id="contact-submit" type="submit">Invia la richiesta</button></div>
+              <p class="status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
-        <div class="contact-map" aria-label="Mappa della sede di Laboratorio Casella">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d866.694669318965!2d11.958884761704022!3d45.436156278618796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477efb9d100c5cc7%3A0x9ff699c8fc097628!2sLaboratorio%20Casella%20di%20Matteo%20Casella!5e1!3m2!1sit!2sit!4v1791391898786!5m2!1sit!2sit"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            title="Mappa Laboratorio Casella"
-            tabindex="-1">
-          </iframe>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d866.694669318965!2d11.958884761704022!3d45.436156278618796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477efb9d100c5cc7%3A0x9ff699c8fc097628!2sLaboratorio%20Casella%20di%20Matteo%20Casella!5e1!3m2!1sit!2sit!4v1791391898786!5m2!1sit!2sit" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mappa: Laboratorio Casella, Via del Progresso 12, Vigonza"></iframe>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer>
-    <div class="wrap footer-inner">
-      <span>© Laboratorio Casella di Casella Matteo</span>
-      <span>Via del Progresso 12 · 35010 Vigonza (PD) · P.IVA 05284480281 · <a href="privacy.html" style="text-decoration:underline">Privacy</a></span>
+    <div class="sheet foot">
+      <span>© Laboratorio Casella di Casella Matteo · P.IVA 05284480281</span>
+      <span>Via del Progresso 12 · 35010 Vigonza (PD) · <a href="privacy.html">Informativa privacy</a></span>
     </div>
   </footer>
+
+  <nav class="callbar" aria-label="Contatto rapido">
+    <a href="tel:+393280133770"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Chiama</a>
+    <a href="https://wa.me/393280133770" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5"/></svg>WhatsApp</a>
+  </nav>
+
 <script>
-const contactForm = document.getElementById("contact-form");
-const contactSubmit = document.getElementById("contact-submit");
-const formStatus = document.getElementById("form-status");
-contactForm.addEventListener("submit", async (event) => {
+const form = document.getElementById("contact-form");
+const submit = document.getElementById("contact-submit");
+const statusEl = document.getElementById("form-status");
+function setStatus(msg, kind){ statusEl.textContent = msg; statusEl.className = "status" + (kind ? " " + kind : ""); }
+form.addEventListener("submit", async (event) => {
   event.preventDefault();
-  contactSubmit.disabled = true;
-  contactSubmit.textContent = "Invio in corso...";
-  formStatus.textContent = "";
+  if (!form.checkValidity()) {
+    const bad = form.querySelector(":invalid");
+    setStatus(bad && bad.id === "privacy" ? "Per inviare serve la conferma dell'informativa privacy." : "Controlla i campi evidenziati: sono tutti obbligatori e l'email deve essere valida.", "err");
+    if (bad) bad.focus();
+    return;
+  }
+  submit.disabled = true;
+  submit.textContent = "Invio in corso…";
+  setStatus("");
   const data = {
     name: document.getElementById("nome").value.trim(),
     email: document.getElementById("email").value.trim(),
@@ -330,14 +382,15 @@ contactForm.addEventListener("submit", async (event) => {
     });
     const result = await response.json().catch(() => ({}));
     if (!response.ok || !result.ok) throw new Error(result.error || "Invio non riuscito.");
-    contactForm.reset();
-    formStatus.textContent = "Richiesta inviata correttamente. Ti ricontatteremo al più presto.";
+    form.reset();
+    setStatus("Richiesta inviata. Ti rispondiamo all'indirizzo email che hai indicato.", "ok");
   } catch (error) {
-    formStatus.textContent = error.message || "Si è verificato un errore. Riprova più tardi.";
+    setStatus((error.message || "Invio non riuscito.") + " Riprova o chiama il +39 328 013 3770.", "err");
   } finally {
-    contactSubmit.disabled = false;
-    contactSubmit.textContent = "Invia richiesta";
+    submit.disabled = false;
+    submit.textContent = "Invia la richiesta";
   }
 });
-</script>\n</body>
+</script>
+</body>
 </html>
