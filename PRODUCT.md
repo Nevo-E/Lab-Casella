@@ -28,7 +28,7 @@ Players reach the lab by phone/WhatsApp, the contact form (Supabase edge functio
 - Training levels: Basic, Medium, Pro.
 
 ## Brand Commitments
-- Name: Laboratorio Casella; legal: Laboratorio Casella di Casella Matteo, P.IVA 05284480281, Via del Progresso 12, 35010 Vigonza (PD).
+- Name: Laboratorio Casella; legal: Laboratorio Casella di Matteo Casella, P.IVA 05284480281, Via del Progresso 12, 35010 Vigonza (PD).
 - Logo: IMAGES/Logo-Lab-Casella-removebg-preview.png; icon IMAGES/Logo-Icon.jpg.
 - Language: Italian. Feel requested by owner: clean and professional.
 
